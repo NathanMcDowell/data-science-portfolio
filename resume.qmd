@@ -20,9 +20,6 @@ Software Design
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
-
 `2023-Present`
 __Computer Science, Brigham Young University - Idaho__
 
